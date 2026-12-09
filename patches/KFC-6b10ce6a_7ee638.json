@@ -1,0 +1,754 @@
+[
+    {
+        "gameCode": "KFC",
+        "version": "2026-12-08",
+        "lastUpdated": "2026-12-08 23:12:58",
+        "source": "https://patcher.573.moe/"
+    },
+    {
+        "name": "Game FPS Target",
+        "description": "Forces the game to run at a specific FPS target.",
+        "gameCode": "KFC",
+        "type": "union",
+        "patches": [
+            {
+                "name": "60 FPS (Default)",
+                "patch": {
+                    "offset": 10265278,
+                    "dllName": "soundvoltex.dll",
+                    "data": "4E"
+                }
+            },
+            {
+                "name": "120 FPS",
+                "patch": {
+                    "offset": 10265278,
+                    "dllName": "soundvoltex.dll",
+                    "data": "5E"
+                }
+            }
+        ]
+    },
+    {
+        "name": "Note FPS Target",
+        "description": "Forces the game's notes to run at a specific FPS target.",
+        "gameCode": "KFC",
+        "type": "union",
+        "patches": [
+            {
+                "name": "60 FPS (Default)",
+                "patch": {
+                    "offset": 4321064,
+                    "dllName": "soundvoltex.dll",
+                    "data": "660F6EF0F30FE6F6F20F593508BC5A00"
+                }
+            },
+            {
+                "name": "120 FPS",
+                "patch": {
+                    "offset": 4321064,
+                    "dllName": "soundvoltex.dll",
+                    "data": "B878000000F20F2AF0F24890F2489090"
+                }
+            }
+        ]
+    },
+    {
+        "name": "Standard/Menu Timer Freeze",
+        "description": "Freezes all non-premium area timers.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 2646328,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "84",
+                "dataEnabled": "85"
+            }
+        ]
+    },
+    {
+        "name": "Premium Time Timer Freeze",
+        "description": "Freezes the Premium Time session countdown timer.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 5461717,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "0F85",
+                "dataEnabled": "90E9"
+            },
+            {
+                "offset": 5215290,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "0F84",
+                "dataEnabled": "90E9"
+            },
+            {
+                "offset": 4015318,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "E845F0EFFF",
+                "dataEnabled": "9090909090"
+            }
+        ]
+    },
+    {
+        "name": "Premium Time Length",
+        "description": "Time at which the Premium timer starts. If you have it frozen, that'll be the time shown at all times",
+        "gameCode": "KFC",
+        "type": "union",
+        "patches": [
+            {
+                "name": "00:00",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "AAB9650000000000"
+                }
+            },
+            {
+                "name": "00:01",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "00CA9A3B00000000"
+                }
+            },
+            {
+                "name": "04:20",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "002835893C000000"
+                }
+            },
+            {
+                "name": "07:27",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "00B6461368000000"
+                }
+            },
+            {
+                "name": "11:16",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "0068BD649D000000"
+                }
+            },
+            {
+                "name": "13:37",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "00AAFE38BE000000"
+                }
+            },
+            {
+                "name": "57:30",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "0044064423030000"
+                }
+            },
+            {
+                "name": "69:00",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "00B83AEBC3030000"
+                }
+            },
+            {
+                "name": "10 Minutes (Default)",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "0070C9B28B000000"
+                }
+            },
+            {
+                "name": "15 Minutes",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "00282E8CD1000000"
+                }
+            },
+            {
+                "name": "20 Minutes",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "00E0926517010000"
+                }
+            },
+            {
+                "name": "30 Minutes",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "00505C18A3010000"
+                }
+            },
+            {
+                "name": "45 Minutes",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "00788AA474020000"
+                }
+            },
+            {
+                "name": "60 Minutes",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "00A0B83046030000"
+                }
+            },
+            {
+                "name": "90 Minutes",
+                "patch": {
+                    "offset": 5318046,
+                    "dllName": "soundvoltex.dll",
+                    "data": "00F01449E9040000"
+                }
+            }
+        ]
+    },
+    {
+        "name": "Fix Duplicate Players in Online Matchmaking",
+        "description": "Stops duplicate players from appearing in online matchmaking when a timer freeze patch is used.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 6202917,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "7C",
+                "dataEnabled": "EB"
+            }
+        ]
+    },
+    {
+        "name": "Uncensor All Jackets",
+        "description": "Uncensors all song jackets no matter the region by breaking the path to jacket masks.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 3505072,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "48895C",
+                "dataEnabled": "31C0C3"
+            }
+        ]
+    },
+    {
+        "name": "Fake Region",
+        "description": "Forces the game to run as a specific region without altering language, which allows for region-specific content locking. Use Japan for everything to be unlocked.",
+        "gameCode": "KFC",
+        "type": "union",
+        "patches": [
+            {
+                "name": "Default",
+                "patch": {
+                    "offset": 3269078,
+                    "dllName": "soundvoltex.dll",
+                    "data": "E845BC2E0085C00F85FA000000"
+                }
+            },
+            {
+                "name": "Japan (J)",
+                "patch": {
+                    "offset": 3269078,
+                    "dllName": "soundvoltex.dll",
+                    "data": "B8000000008905D38984009090"
+                }
+            },
+            {
+                "name": "Korea (K)",
+                "patch": {
+                    "offset": 3269078,
+                    "dllName": "soundvoltex.dll",
+                    "data": "B8010000008905D38984009090"
+                }
+            },
+            {
+                "name": "Asia (A)",
+                "patch": {
+                    "offset": 3269078,
+                    "dllName": "soundvoltex.dll",
+                    "data": "B8020000008905D38984009090"
+                }
+            },
+            {
+                "name": "Indonesia (Y)",
+                "patch": {
+                    "offset": 3269078,
+                    "dllName": "soundvoltex.dll",
+                    "data": "B8030000008905D38984009090"
+                }
+            },
+            {
+                "name": "America (U)",
+                "patch": {
+                    "offset": 3269078,
+                    "dllName": "soundvoltex.dll",
+                    "data": "B8040000008905D38984009090"
+                }
+            }
+        ]
+    },
+    {
+        "name": "Force English Sort Options",
+        "description": "Forces the game to use English sort options within the FX-R menu in song select.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 5410908,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "8B15E62AE000",
+                "dataEnabled": "BA0100000090"
+            },
+            {
+                "offset": 5410982,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "8B159C2AE000",
+                "dataEnabled": "BA0100000090"
+            },
+            {
+                "offset": 5411048,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "8B155A2AE000",
+                "dataEnabled": "BA0100000090"
+            },
+            {
+                "offset": 5411113,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "8B15192AE000",
+                "dataEnabled": "BA0100000090"
+            },
+            {
+                "offset": 5411179,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "8B15D729E000",
+                "dataEnabled": "BA0100000090"
+            },
+            {
+                "offset": 5411244,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "8B159629E000",
+                "dataEnabled": "BA0100000090"
+            },
+            {
+                "offset": 5411319,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "8B154B29E000",
+                "dataEnabled": "BA0100000090"
+            },
+            {
+                "offset": 5411402,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "8B15F828E000",
+                "dataEnabled": "BA0100000090"
+            },
+            {
+                "offset": 10151684,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "B930B330A23087730698",
+                "dataEnabled": "530063006F0072006500"
+            }
+        ]
+    },
+    {
+        "name": "Unscramble Touch Screen Keypad",
+        "description": "Unscrambles the touchscreen's Keypad.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 2331401,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "E8F2100000",
+                "dataEnabled": "B801000000"
+            }
+        ]
+    },
+    {
+        "name": "Force Enable Average Score",
+        "description": "Bypass checks to enable music level average score for users below 20 volforce.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 2287519,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "7C40",
+                "dataEnabled": "9090"
+            },
+            {
+                "offset": 2287535,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "7430",
+                "dataEnabled": "9090"
+            },
+            {
+                "offset": 2813813,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "7C26",
+                "dataEnabled": "9090"
+            },
+            {
+                "offset": 2813829,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "7416",
+                "dataEnabled": "9090"
+            },
+            {
+                "offset": 5839222,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "7C4C",
+                "dataEnabled": "9090"
+            },
+            {
+                "offset": 5839237,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "743D",
+                "dataEnabled": "9090"
+            },
+            {
+                "offset": 6396592,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "4883EC",
+                "dataEnabled": "B001C3"
+            }
+        ]
+    },
+    {
+        "name": "Hide premium guide banner",
+        "description": "blpass_ef (rainbow outline on health gauge) is shown instead of pt_sousa_usr.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 4545233,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "8BF75000",
+                "dataEnabled": "7BF75000"
+            }
+        ]
+    },
+    {
+        "name": "Hide all bottom text",
+        "description": "Hides all text typically found in the bottom corners of the screen such as \"PASELI\" or \"FREE PLAY\".",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 9658536,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "4652454520504C4159",
+                "dataEnabled": "000000000000000000"
+            },
+            {
+                "offset": 9658584,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "4556454E54204D4F4445",
+                "dataEnabled": "00000000000000000000"
+            },
+            {
+                "offset": 9658568,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "54454E4B4149434849204D4F4445",
+                "dataEnabled": "0000000000000000000000000000"
+            },
+            {
+                "offset": 9658600,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "504153454C493A202573202B202573",
+                "dataEnabled": "000000000000000000000000000000"
+            },
+            {
+                "offset": 9658632,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "4352454449543A202564202020434F494E3A202564202F202564",
+                "dataEnabled": "0000000000000000000000000000000000000000000000000000"
+            },
+            {
+                "offset": 9658552,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "4352454449543A20256400",
+                "dataEnabled": "0000000000000000000000"
+            },
+            {
+                "offset": 9658512,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "504153454C493A204E4F5420415641494C41424C45",
+                "dataEnabled": "000000000000000000000000000000000000000000"
+            },
+            {
+                "offset": 9658488,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "504153454C493A204E4F204143434F554E54",
+                "dataEnabled": "000000000000000000000000000000000000"
+            },
+            {
+                "offset": 9658615,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "00504153454C493A20257300",
+                "dataEnabled": "000000000000000000000000"
+            },
+            {
+                "offset": 9658664,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "455854524120504153454C493A202573",
+                "dataEnabled": "00000000000000000000000000000000"
+            },
+            {
+                "offset": 9658475,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "0025302A6400",
+                "dataEnabled": "000000000000"
+            },
+            {
+                "offset": 9658240,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "8347815B83578393834F928682C582B728257381602989F08F9C82B782E982C982CD8365835883678381836A8385815B82C993FC82E8814183658393834C815B82F02030302C2030302C2030302C20362C20302082CC8F8782C5899F82B582C482AD82BE82B382A281420A8347815B83578393834F82F08DC48A4A82B782E98FEA8D8782CD8365835883678356815B839382C530302C2030302C2030302C20362C20312082CC8F8782C5899F82B582C482AD82BE82B382A28142",
+                "dataEnabled": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            }
+        ]
+    },
+    {
+        "name": "Hide Timers",
+        "description": "Hides the timer on the main and sub screens. Recommended with a timer freeze patch.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 1692030,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "01",
+                "dataEnabled": "00"
+            },
+            {
+                "offset": 2645402,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "400FB6D5",
+                "dataEnabled": "33D29090"
+            },
+            {
+                "offset": 2650766,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "01",
+                "dataEnabled": "00"
+            },
+            {
+                "offset": 2649652,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "01",
+                "dataEnabled": "00"
+            },
+            {
+                "offset": 2124243,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "F30F1015E9417C00",
+                "dataEnabled": "0F57D29090909090"
+            },
+            {
+                "offset": 2126081,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "F30F1015BB3A7C00",
+                "dataEnabled": "0F57D29090909090"
+            },
+            {
+                "offset": 2130805,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "0F28DF0F28D7",
+                "dataEnabled": "0F57DB33D290"
+            },
+            {
+                "offset": 2131043,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "0F28DF0F28D7",
+                "dataEnabled": "0F57DB33D290"
+            },
+            {
+                "offset": 2130815,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "7DE44900",
+                "dataEnabled": "EDE04900"
+            },
+            {
+                "offset": 2131053,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "8FE34900",
+                "dataEnabled": "FFDF4900"
+            }
+        ]
+    },
+    {
+        "name": "Force Enable Headphones",
+        "description": "Forces the game to treat headphones as always connected, keeping headphone volume controls enabled on cabinets or setups without jack detection.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 6638150,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "0F10060F114760",
+                "dataEnabled": "C7476001000000"
+            }
+        ]
+    },
+    {
+        "name": "Audio Mode",
+        "description": "Changes audio mode. If ASIO driver is not set, fall back to WASAPI.",
+        "caution": "Try using spice2x's '-wasapishared' and '-lowlatencysharedaudio' options for better results.",
+        "gameCode": "KFC",
+        "type": "union",
+        "patches": [
+            {
+                "name": "ASIO 8ch (Default)",
+                "patch": {
+                    "offset": 6725383,
+                    "dllName": "soundvoltex.dll",
+                    "data": "2B"
+                }
+            },
+            {
+                "name": "ASIO 2ch",
+                "patch": {
+                    "offset": 6725383,
+                    "dllName": "soundvoltex.dll",
+                    "data": "2A"
+                }
+            },
+            {
+                "name": "WASAPI Shared (48kHz)",
+                "patch": {
+                    "offset": 6725383,
+                    "dllName": "soundvoltex.dll",
+                    "data": "00"
+                }
+            },
+            {
+                "name": "WASAPI Exclusive (16bit 44.1kHz 2ch)",
+                "patch": {
+                    "offset": 6725383,
+                    "dllName": "soundvoltex.dll",
+                    "data": "02"
+                }
+            },
+            {
+                "name": "WASAPI Exclusive (24bit 44.1kHz 2ch)",
+                "patch": {
+                    "offset": 6725383,
+                    "dllName": "soundvoltex.dll",
+                    "data": "04"
+                }
+            },
+            {
+                "name": "WASAPI Exclusive (24bit 44.1kHz 6ch)",
+                "patch": {
+                    "offset": 6725383,
+                    "dllName": "soundvoltex.dll",
+                    "data": "0E"
+                }
+            }
+        ]
+    },
+    {
+        "name": "Disable Subscreen in Valkyrie mode",
+        "description": "Forces the game to ignore secondary displays and run without a subscreen in Valkyrie mode.",
+        "caution": "Only for Valkyrie (G-spec) mode. Consider using spice2x's \"-sdvxnosub\" option instead.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 6134885,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "410F93C6",
+                "dataEnabled": "41B60090"
+            }
+        ]
+    },
+    {
+        "name": "Force BIO2 (KFC) IO in Valkyrie mode",
+        "description": "Forces the game to use standard BIO2 (KFC) IO instead of Valkyrie IO when running in Valkyrie mode.",
+        "caution": "Intended for older arcade cabinets running Valkyrie mode. Leave disabled unless you know you need it.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 6459509,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "87050000",
+                "dataEnabled": "A70C0000"
+            }
+        ]
+    },
+    {
+        "name": "Disable monitor change",
+        "description": "Prevents the game from modifying Windows display and monitor settings on startup.",
+        "caution": "Typically not required when running with spice2x.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 4323665,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "75",
+                "dataEnabled": "EB"
+            }
+        ]
+    },
+    {
+        "name": "Disable power change",
+        "description": "Prevents the game from modifying Windows power plan and CPU C-state settings on startup.",
+        "caution": "Typically not required when running with spice2x.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 4323513,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "75",
+                "dataEnabled": "EB"
+            }
+        ]
+    },
+    {
+        "name": "Valkyrie Mode 60Hz",
+        "description": "Allows Valkyrie (G-spec) mode to run at 60Hz instead of requiring a 120Hz display.",
+        "caution": "Only for Valkyrie (G-spec) mode. May require \"Force BIO2 (KFC) IO in Valkyrie mode\" depending on your setup.",
+        "gameCode": "KFC",
+        "type": "memory",
+        "patches": [
+            {
+                "offset": 4323704,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "74",
+                "dataEnabled": "75"
+            },
+            {
+                "offset": 6136475,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "74",
+                "dataEnabled": "75"
+            },
+            {
+                "offset": 6138816,
+                "dllName": "soundvoltex.dll",
+                "dataDisabled": "74",
+                "dataEnabled": "75"
+            }
+        ]
+    }
+]
