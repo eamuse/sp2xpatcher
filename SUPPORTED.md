@@ -363,6 +363,7 @@ Patches for which we don't know the corresponding game version.
 | KFC | soundvoltex.dll | 2026-11-10 | [KFC-6aebf3e0_7caa98](patches/KFC-6aebf3e0_7caa98.json) |
 | KFC | soundvoltex.dll | 2026-11-24 | [KFC-6afe4283_7cadd8](patches/KFC-6afe4283_7cadd8.json) |
 | KFC | soundvoltex.dll | 2026-12-08 | [KFC-6b10ce6a_7ee638](patches/KFC-6b10ce6a_7ee638.json) |
+| KFC | soundvoltex.dll | 2026-12-11 | [KFC-6b1a5e0a_7ee6b8](patches/KFC-6b1a5e0a_7ee6b8.json) |
 
 </details>
 
