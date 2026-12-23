@@ -241,6 +241,8 @@ Patches for which we don't know the corresponding game version.
 | LDJ-010 | bm2dx.dll | 2026-10-13 | [LDJ-6ac5f8ce_b0294c](patches/LDJ-6ac5f8ce_b0294c.json) |
 | LDJ-010 | bm2dx.dll | 2026-10-27 | [LDJ-6ad9970d_adfd5c](patches/LDJ-6ad9970d_adfd5c.json) |
 | LDJ-010 | bm2dx.dll | 2026-11-24 | [LDJ-6af6caf8_af15bc](patches/LDJ-6af6caf8_af15bc.json) |
+| LDJ-010 | bm2dx.dll | 2026-12-22 | [LDJ-6b234ae5_af883c](patches/LDJ-6b234ae5_af883c.json) |
+| LDJ-012 | bm2dx.dll | 2026-12-22 | [LDJ-6b234e8e_a2b8dc](patches/LDJ-6b234e8e_a2b8dc.json) |
 
 </details>
 
@@ -364,6 +366,7 @@ Patches for which we don't know the corresponding game version.
 | KFC | soundvoltex.dll | 2026-11-24 | [KFC-6afe4283_7cadd8](patches/KFC-6afe4283_7cadd8.json) |
 | KFC | soundvoltex.dll | 2026-12-08 | [KFC-6b10ce6a_7ee638](patches/KFC-6b10ce6a_7ee638.json) |
 | KFC | soundvoltex.dll | 2026-12-11 | [KFC-6b1a5e0a_7ee6b8](patches/KFC-6b1a5e0a_7ee6b8.json) |
+| KFC | soundvoltex.dll | 2026-12-21 | [KFC-6b2265ba_7f0918](patches/KFC-6b2265ba_7f0918.json) |
 
 </details>
 
